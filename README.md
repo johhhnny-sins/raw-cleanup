@@ -15,6 +15,8 @@ RAW Cleanup finds the RAW files you never exported to JPG and moves them to a se
 > [!NOTE]
 > **Early version (0.1).** Look through the moved files before you delete them. A RAW without a JPG can still be a photo you want.
 
+![Demo: RAW Cleanup](images/demo.gif)
+
 ## What has been tested
 
 | Setup | Status |
@@ -80,6 +82,17 @@ You can use `--jpg` more than once, for example for the album and the social med
 **Does it change my Lightroom catalog?** No. Lightroom will show the moved photos as missing. `--undo` brings them back.
 
 **Does it use stars or color labels?** No. The only rule is whether an exported JPG exists.
+
+## More free tools
+
+- [SD Archive](https://github.com/johhhnny-sins/sd-archive): Copy SD cards to two drives and verify every file
+- [Wedding Auto Exposure](https://github.com/johhhnny-sins/lightroom-wedding-auto-exposure): Batch exposure and white balance in Lightroom Classic, learned from your own edits
+- [Photo Archive Shrinker](https://github.com/johhhnny-sins/photo-archive-shrinker): Make delivered JPG photos about three times smaller, with undo
+- [Android Photo Backup](https://github.com/johhhnny-sins/android-photo-backup): Copy photos from an Android phone to a PC over USB, verified
+- [Debloat Android](https://github.com/johhhnny-sins/debloat-android): Turn off Android bloatware over ADB, no root, reversible
+- [Debloat LG TV](https://github.com/johhhnny-sins/debloat-lg-tv): Free up memory on a rooted LG webOS TV
+- [Live Radio Translator](https://github.com/johhhnny-sins/live-radio-translator): Turn foreign radio into text on your PC, with an MCP server for Claude
+- [WordPress Git Backup](https://github.com/johhhnny-sins/wordpress-git-backup): Keep the history of your WordPress pages and posts in Git
 
 ## Contributing
 

@@ -15,6 +15,8 @@ RAW Cleanup găsește fișierele RAW pe care nu le-ai exportat niciodată în JP
 > [!NOTE]
 > **Versiune timpurie (0.1).** Uită-te prin fișierele mutate înainte să le ștergi. Un RAW fără JPG poate fi totuși o poză pe care o vrei.
 
+![Demo: RAW Cleanup](images/demo.gif)
+
 ## Ce s-a testat
 
 | Configurație | Rezultat |
@@ -80,6 +82,17 @@ Poți folosi `--jpg` de mai multe ori, de exemplu pentru exportul de album și c
 **Îmi modifică catalogul Lightroom?** Nu. Lightroom va arăta pozele mutate ca lipsă. `--undo` le aduce înapoi.
 
 **Ține cont de stele sau de etichetele de culoare?** Nu. Singura regulă e dacă există un JPG exportat.
+
+## Alte unelte gratuite
+
+- [SD Archive](https://github.com/johhhnny-sins/sd-archive/blob/main/README.ro.md): Copiază cardurile SD pe două discuri și verifică fiecare fișier
+- [Wedding Auto Exposure](https://github.com/johhhnny-sins/lightroom-wedding-auto-exposure/blob/main/README.ro.md): Expunere și temperatură de culoare în serie în Lightroom Classic, învățate din editările tale
+- [Photo Archive Shrinker](https://github.com/johhhnny-sins/photo-archive-shrinker/blob/main/README.ro.md): Face pozele JPG livrate de vreo trei ori mai mici, cu anulare
+- [Android Photo Backup](https://github.com/johhhnny-sins/android-photo-backup/blob/main/README.ro.md): Copiază pozele de pe un telefon Android pe PC prin USB, cu verificare
+- [Debloat Android](https://github.com/johhhnny-sins/debloat-android/blob/main/README.ro.md): Oprește aplicațiile inutile de pe Android prin ADB, fără root, reversibil
+- [Debloat LG TV](https://github.com/johhhnny-sins/debloat-lg-tv/blob/main/README.ro.md): Eliberează memorie pe un televizor LG webOS cu root
+- [Live Radio Translator](https://github.com/johhhnny-sins/live-radio-translator/blob/main/README.ro.md): Transformă radioul străin în text pe PC-ul tău, cu server MCP pentru Claude
+- [WordPress Git Backup](https://github.com/johhhnny-sins/wordpress-git-backup/blob/main/README.ro.md): Păstrează în Git istoricul paginilor și articolelor WordPress
 
 ## Contribuie
 

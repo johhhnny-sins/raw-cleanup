@@ -15,6 +15,8 @@ RAW Cleanup repère les fichiers RAW que vous n’avez jamais exportés en JPG e
 > [!NOTE]
 > **Première version (0.1).** Parcourez les fichiers déplacés avant de les supprimer. Un RAW sans JPG peut rester une photo à garder.
 
+![Démonstration: RAW Cleanup](images/demo.gif)
+
 ## Ce qui a été testé
 
 | Configuration | Résultat |
@@ -80,6 +82,17 @@ Vous pouvez utiliser `--jpg` plusieurs fois, par exemple pour les exports de l�
 **Modifie-t-il mon catalogue Lightroom ?** Non. Lightroom indiquera que les photos déplacées sont introuvables. `--undo` les remet en place.
 
 **Tient-il compte des étoiles ou des libellés de couleur ?** Non. La seule règle est l’existence d’un JPG exporté.
+
+## D’autres outils gratuits
+
+- [SD Archive](https://github.com/johhhnny-sins/sd-archive/blob/main/README.fr.md): Copie les cartes SD sur deux disques et vérifie chaque fichier
+- [Wedding Auto Exposure](https://github.com/johhhnny-sins/lightroom-wedding-auto-exposure/blob/main/README.fr.md): Exposition et balance des blancs par lot dans Lightroom Classic, apprises de vos propres retouches
+- [Photo Archive Shrinker](https://github.com/johhhnny-sins/photo-archive-shrinker/blob/main/README.fr.md): Réduit les photos JPG livrées à environ un tiers, avec annulation
+- [Android Photo Backup](https://github.com/johhhnny-sins/android-photo-backup/blob/main/README.fr.md): Copie les photos d’un téléphone Android vers un PC en USB, avec vérification
+- [Debloat Android](https://github.com/johhhnny-sins/debloat-android/blob/main/README.fr.md): Désactive les applications inutiles d’Android via ADB, sans root, réversible
+- [Debloat LG TV](https://github.com/johhhnny-sins/debloat-lg-tv/blob/main/README.fr.md): Libère de la mémoire sur un téléviseur LG webOS rooté
+- [Live Radio Translator](https://github.com/johhhnny-sins/live-radio-translator/blob/main/README.fr.md): Transforme la radio étrangère en texte sur votre PC, avec un serveur MCP pour Claude
+- [WordPress Git Backup](https://github.com/johhhnny-sins/wordpress-git-backup/blob/main/README.fr.md): Garde dans Git l’historique de vos pages et articles WordPress
 
 ## Contribuer
 

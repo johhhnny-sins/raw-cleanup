@@ -15,6 +15,8 @@ RAW Cleanup 会找出从未导出为 JPG 的 RAW 文件，并移到单独的文�
 > [!NOTE]
 > **早期版本 (0.1)。** 删除之前，请先浏览移出的文件。没有 JPG 的 RAW 也可能是你想保留的照片。
 
+![演示: RAW Cleanup](images/demo.gif)
+
 ## 测试情况
 
 | 环境 | 结果 |
@@ -80,6 +82,17 @@ py raw_cleanup.py "D:\Wedding\RAW" --undo
 **会更改我的 Lightroom 目录吗？** 不会。Lightroom 会把移走的照片显示为丢失，`--undo` 可以移回来。
 
 **会参考星级或颜色标签吗？** 不会。唯一的规则是有没有导出的 JPG。
+
+## 更多免费工具
+
+- [SD Archive](https://github.com/johhhnny-sins/sd-archive/blob/main/README.zh-CN.md): 将 SD 卡复制到两个硬盘并校验每个文件
+- [Wedding Auto Exposure](https://github.com/johhhnny-sins/lightroom-wedding-auto-exposure/blob/main/README.zh-CN.md): 在 Lightroom Classic 中批量调整曝光和白平衡，从你自己的修图中学习
+- [Photo Archive Shrinker](https://github.com/johhhnny-sins/photo-archive-shrinker/blob/main/README.zh-CN.md): 将已交付的 JPG 照片缩小到约三分之一，可撤销
+- [Android Photo Backup](https://github.com/johhhnny-sins/android-photo-backup/blob/main/README.zh-CN.md): 通过 USB 将安卓手机照片复制到电脑并校验
+- [Debloat Android](https://github.com/johhhnny-sins/debloat-android/blob/main/README.zh-CN.md): 通过 ADB 停用安卓预装软件，无需 root，可恢复
+- [Debloat LG TV](https://github.com/johhhnny-sins/debloat-lg-tv/blob/main/README.zh-CN.md): 为已 root 的 LG webOS 电视释放内存
+- [Live Radio Translator](https://github.com/johhhnny-sins/live-radio-translator/blob/main/README.zh-CN.md): 在电脑上把外语广播转成文字，并为 Claude 提供 MCP 服务器
+- [WordPress Git Backup](https://github.com/johhhnny-sins/wordpress-git-backup/blob/main/README.zh-CN.md): 用 Git 保存 WordPress 页面和文章的历史记录
 
 ## 参与贡献
 

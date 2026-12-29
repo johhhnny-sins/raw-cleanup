@@ -16,6 +16,8 @@
 
 > **إصدار مبكر (0.1).** راجع الملفات المنقولة قبل حذفها. فقد يكون ملف RAW بلا JPG صورةً ما زلت تريدها.
 
+![عرض توضيحي: RAW Cleanup](images/demo.gif)
+
 ## ما الذي جرى اختباره
 
 | البيئة | النتيجة |
@@ -85,6 +87,17 @@ py raw_cleanup.py "D:\Wedding\RAW" --undo
 **هل تغيّر كتالوج Lightroom؟** لا. سيعرض Lightroom الصور المنقولة على أنها مفقودة، ويعيدها `--undo`.
 
 **هل تراعي النجوم أو ملصقات الألوان؟** لا. القاعدة الوحيدة هي وجود ملف JPG مصدَّر.
+
+## المزيد من الأدوات المجانية
+
+- [SD Archive](https://github.com/johhhnny-sins/sd-archive/blob/main/README.ar.md): نسخ بطاقات SD إلى قرصين والتحقق من كل ملف
+- [Wedding Auto Exposure](https://github.com/johhhnny-sins/lightroom-wedding-auto-exposure/blob/main/README.ar.md): ضبط التعريض وتوازن اللون الأبيض دفعة واحدة في Lightroom Classic، بالتعلّم من تعديلاتك
+- [Photo Archive Shrinker](https://github.com/johhhnny-sins/photo-archive-shrinker/blob/main/README.ar.md): تصغير صور JPG المسلَّمة إلى نحو الثلث، مع إمكانية التراجع
+- [Android Photo Backup](https://github.com/johhhnny-sins/android-photo-backup/blob/main/README.ar.md): نسخ الصور من هاتف Android إلى الحاسوب عبر USB مع التحقق منها
+- [Debloat Android](https://github.com/johhhnny-sins/debloat-android/blob/main/README.ar.md): تعطيل تطبيقات Android غير الضرورية عبر ADB، دون روت وقابل للتراجع
+- [Debloat LG TV](https://github.com/johhhnny-sins/debloat-lg-tv/blob/main/README.ar.md): تحرير الذاكرة على تلفاز LG webOS يعمل بصلاحيات الروت
+- [Live Radio Translator](https://github.com/johhhnny-sins/live-radio-translator/blob/main/README.ar.md): تحويل الإذاعات الأجنبية إلى نص على حاسوبك، مع خادم MCP لـ Claude
+- [WordPress Git Backup](https://github.com/johhhnny-sins/wordpress-git-backup/blob/main/README.ar.md): حفظ سجل صفحات ومقالات WordPress في Git
 
 ## المساهمة
 

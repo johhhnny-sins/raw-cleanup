@@ -26,3 +26,5 @@ Do not run `raw_cleanup.py` without arguments: it asks questions in the window.
 ## Editing this repo
 
 - `raw_cleanup.py` is the whole tool, standard library only. Tests: `py -m pip install pillow`, then `py tests/test_raw_cleanup.py`.
+- `images/demo.gif` is a 10 to 15 second recording of real output. Record it again when the output changes.
+- “More free tools” lists the author’s other public tools. When a new one is published, add it here, in all 9 languages.
