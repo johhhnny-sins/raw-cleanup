@@ -12,6 +12,12 @@ RAW Cleanup encuentra los archivos RAW que nunca exportaste a JPG y los mueve a 
 <a href="https://buy.stripe.com/5kQ8wQ01hbys7MVbGQ5wI01"><img src="https://img.shields.io/badge/Leave_a_tip-635BFF?style=for-the-badge&logo=stripe&logoColor=white" alt="Deja una propina" height="46"></a>
 </p>
 
+**Por qué esta**
+
+- **Encuentra fotos renombradas**: compara la cámara y la hora de captura, no solo el nombre
+- **Prudente**: si no está segura, conserva el RAW
+- **Gratis y con deshacer**: los archivos se mueven, nunca se borran, y un comando los devuelve
+
 > [!NOTE]
 > **Versión inicial (0.1).** Revisa los archivos movidos antes de borrarlos. Un RAW sin JPG puede ser una foto que todavía quieres.
 
@@ -84,6 +90,8 @@ Puedes usar `--jpg` varias veces, por ejemplo para las exportaciones del álbum 
 | [dRAW](https://foxp.github.io/dRAW) | Gratis | No, compara por el nombre del archivo |
 
 Comprobado el 30 de diciembre de 2026. Pair Cleaner tiene ventana y también funciona en Mac. Raw Cleanup se usa desde la línea de comandos.
+
+En otro evento real, revisar 1.932 archivos RAW (56 GB) tardó 37 segundos. Ninguno de los 45 JPG entregados tenía el nombre de un RAW; Raw Cleanup encontró 41 y conservó los 70 RAW de esos mismos segundos. Los otros 4 no tenían fecha de captura, así que se detuvo y avisó.
 
 ## Preguntas frecuentes
 

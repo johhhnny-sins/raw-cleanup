@@ -12,6 +12,12 @@ RAW Cleanup găsește fișierele RAW pe care nu le-ai exportat niciodată în JP
 <a href="https://buy.stripe.com/5kQ8wQ01hbys7MVbGQ5wI01"><img src="https://img.shields.io/badge/Leave_a_tip-635BFF?style=for-the-badge&logo=stripe&logoColor=white" alt="Lasă un bacșiș" height="46"></a>
 </p>
 
+**De ce asta**
+
+- **Găsește și pozele redenumite**: compară aparatul și ora fotografierii, nu doar numele fișierului
+- **Prudent**: când nu e sigur, păstrează RAW-ul
+- **Gratuit, cu anulare**: fișierele sunt mutate, niciodată șterse, iar o comandă le aduce înapoi
+
 > [!NOTE]
 > **Versiune timpurie (0.1).** Uită-te prin fișierele mutate înainte să le ștergi. Un RAW fără JPG poate fi totuși o poză pe care o vrei.
 
@@ -84,6 +90,8 @@ Poți folosi `--jpg` de mai multe ori, de exemplu pentru exportul de album și c
 | [dRAW](https://foxp.github.io/dRAW) | Gratuit | Nu, potrivește după numele fișierului |
 
 Verificat pe 30 decembrie 2026. Pair Cleaner are fereastră și merge și pe Mac. Raw Cleanup se folosește din linia de comandă.
+
+La alt eveniment real, verificarea a 1.932 de fișiere RAW (56 GB) a durat 37 de secunde. Niciunul dintre cele 45 de JPG-uri livrate nu avea numele unui RAW; Raw Cleanup a potrivit 41 și a păstrat toate cele 70 de RAW-uri din acele secunde. Celelalte 4 nu aveau data fotografierii, așa că s-a oprit și a spus asta.
 
 ## Întrebări frecvente
 

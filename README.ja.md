@@ -12,6 +12,12 @@ RAW Cleanup は、一度も JPG に書き出していない RAW ファイルを�
 <a href="https://buy.stripe.com/5kQ8wQ01hbys7MVbGQ5wI01"><img src="https://img.shields.io/badge/Leave_a_tip-635BFF?style=for-the-badge&logo=stripe&logoColor=white" alt="チップを送る" height="46"></a>
 </p>
 
+**選ぶ理由**
+
+- **名前を変えた写真も見つける**：ファイル名だけでなく、カメラと撮影時刻も照合します
+- **慎重**：判断できないときは RAW を残します
+- **無料で、元に戻せる**：ファイルは移動するだけで削除せず、コマンド 1 つで戻せます
+
 > [!NOTE]
 > **初期バージョン (0.1) です。** 削除する前に、移動したファイルに目を通してください。JPG のない RAW にも、残したい写真があるかもしれません。
 
@@ -84,6 +90,8 @@ py raw_cleanup.py "D:\Wedding\RAW" --undo
 | [dRAW](https://foxp.github.io/dRAW) | 無料 | いいえ、ファイル名で照合する |
 
 2026 年 12 月 30 日に確認。Pair Cleaner にはウィンドウがあり、Mac でも動きます。Raw Cleanup はコマンドラインで使います。
+
+別の実際のイベントでは、RAW 1,932 ファイル（56 GB）の確認に 37 秒かかりました。納品した JPG 45 枚に RAW と同名のものはありませんでしたが、Raw Cleanup は 41 枚を照合し、同じ秒に撮った RAW 70 ファイルをすべて残しました。残り 4 枚は撮影日時がなく、ツールは停止して知らせました。
 
 ## よくある質問
 
