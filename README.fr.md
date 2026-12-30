@@ -75,6 +75,16 @@ Vous pouvez utiliser `--jpg` plusieurs fois, par exemple pour les exports de l�
 
 > Lis AGENTS.md. Lance la simulation, explique-moi le résultat et demande-moi avant toute modification.
 
+## Comparaison avec d’autres outils
+
+| Outil | Prix | Retrouve le RAW d’un JPG renommé ? |
+|---|---|---|
+| **Raw Cleanup** | **Gratuit** | **Oui, par appareil et heure de prise de vue : 285 sur 288 lors d’un test réel** |
+| [RAW and JPEG Pair Cleaner](https://flaviocopes.com/apps/raw-and-jpeg-pair-cleaner/) | $19 | Non, d’après sa propre page |
+| [dRAW](https://foxp.github.io/dRAW) | Gratuit | Cherche un JPG correspondant dans le même dossier |
+
+Vérifié le 30 décembre 2026. Pair Cleaner a une fenêtre et fonctionne aussi sur Mac. Raw Cleanup s’utilise en ligne de commande.
+
 ## Questions fréquentes
 
 **Pourquoi s’arrête-t-il sur les JPG sans date ?** Leurs RAW ne peuvent pas être reconnus et sembleraient inutilisés. Exportez avec les métadonnées, ou ajoutez `--allow-undated` si ces fichiers ne viennent pas de cette séance.

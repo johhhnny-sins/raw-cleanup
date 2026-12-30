@@ -75,6 +75,16 @@ You can use `--jpg` more than once, for example for the album and the social med
 
 > Read AGENTS.md. Run the simulation, explain the result, and ask me before you change anything.
 
+## How it compares
+
+| Tool | Price | Finds the RAW of a renamed JPG? |
+|---|---|---|
+| **Raw Cleanup** | **Free** | **Yes, by camera and capture time: 285 of 288 in a real test** |
+| [RAW and JPEG Pair Cleaner](https://flaviocopes.com/apps/raw-and-jpeg-pair-cleaner/) | $19 | No, according to its own page |
+| [dRAW](https://foxp.github.io/dRAW) | Free | Looks for a matching JPG in the same folder |
+
+Checked on 30 December 2026. Pair Cleaner has a window and also runs on Mac. Raw Cleanup works from the command line.
+
 ## FAQ
 
 **Why does it stop at JPG files without a date?** Their RAW files cannot be recognised and would look unused. Export with metadata, or add `--allow-undated` if those files are not from this shoot.

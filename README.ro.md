@@ -75,6 +75,16 @@ Poți folosi `--jpg` de mai multe ori, de exemplu pentru exportul de album și c
 
 > Citește AGENTS.md. Rulează simularea, explică-mi rezultatul și întreabă-mă înainte să schimbi ceva.
 
+## Față de alte programe
+
+| Unealtă | Preț | Găsește RAW-ul unui JPG redenumit? |
+|---|---|---|
+| **Raw Cleanup** | **Gratuit** | **Da, după aparat și ora fotografierii: 285 din 288 la un test real** |
+| [RAW and JPEG Pair Cleaner](https://flaviocopes.com/apps/raw-and-jpeg-pair-cleaner/) | $19 | Nu, scrie chiar pe pagina lui |
+| [dRAW](https://foxp.github.io/dRAW) | Gratuit | Caută un JPG pereche în același folder |
+
+Verificat pe 30 decembrie 2026. Pair Cleaner are fereastră și merge și pe Mac. Raw Cleanup se folosește din linia de comandă.
+
 ## Întrebări frecvente
 
 **De ce se oprește la JPG-urile fără dată?** RAW-urile lor nu pot fi recunoscute și ar părea nefolosite. Exportă cu metadate sau adaugă `--allow-undated`, dacă fișierele acelea nu sunt de la ședința asta.

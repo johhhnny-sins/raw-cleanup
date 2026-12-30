@@ -75,6 +75,16 @@ py raw_cleanup.py "D:\Wedding\RAW" --undo
 
 > AGENTS.md を読んで、まずシミュレーションを実行し、結果を説明してください。変更する前に必ず確認してください。
 
+## ほかのツールとの比較
+
+| ツール | 価格 | 名前を変えた JPG の RAW を見つけられる？ |
+|---|---|---|
+| **Raw Cleanup** | **無料** | **はい。カメラと撮影時刻で照合し、実際のテストでは 288 枚中 285 枚** |
+| [RAW and JPEG Pair Cleaner](https://flaviocopes.com/apps/raw-and-jpeg-pair-cleaner/) | $19 | いいえ（公式ページの説明による） |
+| [dRAW](https://foxp.github.io/dRAW) | 無料 | 同じフォルダー内で対応する JPG を探す |
+
+2026 年 12 月 30 日に確認。Pair Cleaner にはウィンドウがあり、Mac でも動きます。Raw Cleanup はコマンドラインで使います。
+
 ## よくある質問
 
 **日付のない JPG があると停止するのはなぜですか？** 対応する RAW を特定できず、使っていないように見えてしまうためです。メタデータ付きで書き出すか、この撮影のものでなければ `--allow-undated` を付けてください。
