@@ -81,7 +81,7 @@ py raw_cleanup.py "D:\Wedding\RAW" --undo
 |---|---|---|
 | **Raw Cleanup** | **免费** | **能，按相机和拍摄时间匹配：实测 288 张中找到 285 张** |
 | [RAW and JPEG Pair Cleaner](https://flaviocopes.com/apps/raw-and-jpeg-pair-cleaner/) | $19 | 不能，其官网页面已说明 |
-| [dRAW](https://foxp.github.io/dRAW) | 免费 | 在同一文件夹中查找匹配的 JPG |
+| [dRAW](https://foxp.github.io/dRAW) | 免费 | 不能，它按文件名匹配 |
 
 核对日期：2026 年 12 月 30 日。Pair Cleaner 有图形窗口，也支持 Mac。Raw Cleanup 通过命令行使用。
 

@@ -81,7 +81,7 @@ Puedes usar `--jpg` varias veces, por ejemplo para las exportaciones del álbum 
 |---|---|---|
 | **Raw Cleanup** | **Gratis** | **Sí, por cámara y hora de captura: 285 de 288 en una prueba real** |
 | [RAW and JPEG Pair Cleaner](https://flaviocopes.com/apps/raw-and-jpeg-pair-cleaner/) | $19 | No, según su propia página |
-| [dRAW](https://foxp.github.io/dRAW) | Gratis | Busca un JPG correspondiente en la misma carpeta |
+| [dRAW](https://foxp.github.io/dRAW) | Gratis | No, compara por el nombre del archivo |
 
 Comprobado el 30 de diciembre de 2026. Pair Cleaner tiene ventana y también funciona en Mac. Raw Cleanup se usa desde la línea de comandos.
 

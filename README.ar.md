@@ -86,7 +86,7 @@ py raw_cleanup.py "D:\Wedding\RAW" --undo
 |---|---|---|
 | **Raw Cleanup** | **مجاني** | **نعم، حسب الكاميرا ووقت الالتقاط: 285 من 288 في اختبار حقيقي** |
 | [RAW and JPEG Pair Cleaner](https://flaviocopes.com/apps/raw-and-jpeg-pair-cleaner/) | $19 | لا، بحسب صفحتها |
-| [dRAW](https://foxp.github.io/dRAW) | مجاني | تبحث عن ملف JPG مطابق في المجلد نفسه |
+| [dRAW](https://foxp.github.io/dRAW) | مجاني | لا، تطابق الملفات حسب الاسم |
 
 جرى التحقق في 30 ديسمبر 2026. توفر Pair Cleaner نافذة وتعمل على Mac أيضًا. أما Raw Cleanup فتعمل من سطر الأوامر.
 
